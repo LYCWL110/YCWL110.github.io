@@ -1,0 +1,55 @@
+<!-- Archive Page -->
+<main class="flex-1 w-full max-w-[900px] mx-auto pt-[120px] md:pt-[160px] pb-[80px] px-[20px] md:px-[40px]">
+
+    <!-- Back Link -->
+    <a href="<%- url_for('/') %>" class="inline-flex items-center gap-[8px] text-white/50 hover:text-white/80 transition-colors duration-300 mb-[40px] text-[14px] tracking-wide">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+        返回首页
+    </a>
+
+    <!-- Heading -->
+    <h1 class="text-[28px] md:text-[40px] font-medium leading-[1.3] text-gradient mb-[16px] tracking-widest">
+        文章归档
+    </h1>
+    <p class="text-white/40 text-[14px] mb-[60px] tracking-wide">
+        共 <%- site.posts.length %> 篇文章
+    </p>
+
+    <!-- Archive List by Year -->
+    <% var year = -1; %>
+    <% site.posts.sort('date', -1).each(function(post) { %>
+        <% var postYear = date(post.date, 'YYYY'); %>
+        <% if (postYear !== year) { %>
+            <% year = postYear; %>
+            <!-- Year Header -->
+            <div class="flex items-center gap-[20px] mb-[32px] mt-[48px] first:mt-0">
+                <h2 class="text-[32px] md:text-[40px] font-medium text-white/20 tracking-widest"><%= year %></h2>
+                <div class="flex-1 h-[1px] bg-white/[0.06]"></div>
+            </div>
+        <% } %>
+
+        <!-- Post Item -->
+        <a href="<%- url_for(post.path) %>" class="flex flex-col sm:flex-row sm:items-center gap-[8px] sm:gap-[32px] py-[20px] border-b border-white/[0.06] hover:bg-white/[0.02] px-[16px] -mx-[16px] rounded-[12px] transition-all duration-300 group">
+            <time datetime="<%= date_xml(post.date) %>" class="text-[14px] text-white/40 tracking-wide whitespace-nowrap shrink-0 w-[110px]">
+                <%- date(post.date, 'MM-DD') %>
+            </time>
+            <span class="text-[16px] text-white/70 group-hover:text-white transition-colors tracking-wide line-clamp-1 flex-1">
+                <%- post.title %>
+            </span>
+            <% if (post.categories && post.categories.length) { %>
+            <span class="text-[13px] text-white/30 tracking-wide shrink-0">
+                <% post.categories.each(function(cat) { %><%= cat.name %><% }); %>
+            </span>
+            <% } %>
+        </a>
+    <% }); %>
+
+    <!-- Empty State -->
+    <% if (site.posts.length === 0) { %>
+    <div class="flex flex-col items-center justify-center py-[120px] text-white/30">
+        <svg class="w-16 h-16 mb-[24px]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"/></svg>
+        <p class="text-[14px] tracking-wide">暂无文章</p>
+    </div>
+    <% } %>
+
+</main>

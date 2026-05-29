@@ -1,0 +1,134 @@
+        <!-- Hero Content -->
+        <main class="flex-1 flex flex-col items-center pt-[200px] md:pt-[280px] pb-[102px] px-[20px]">
+            
+            <!-- Heading -->
+            <h1 class="text-[36px] md:text-[56px] font-medium leading-[1.28] max-w-[613px] text-center text-gradient mb-[24px] tracking-widest">
+                欢迎来到实验室
+            </h1>
+
+        </main>
+
+        <!-- Content Sections -->
+        <div class="w-full max-w-[1200px] mx-auto px-[20px] md:px-[60px] flex flex-col gap-[120px] relative z-10">
+            
+            <!-- C++ Section (Checkerboard Left) -->
+            <section class="flex flex-col md:flex-row items-center gap-[40px] md:gap-[80px]">
+                <div class="flex-1 w-full">
+                    <h2 class="text-[32px] md:text-[48px] font-medium text-white mb-[24px] tracking-wide">C++ 编程</h2>
+                    <p class="text-[16px] font-normal text-white/70 leading-[1.6] mb-[40px] tracking-wide">
+                        深入探索现代 C++ 特性、内存管理和高性能计算技术。全面掌握这门核心语言。
+                    </p>
+                    <a href="https://blog.csdn.net/weixin_50502862/category_11602059.html?spm=1001.2014.3001.5515" target="_blank" class="inline-block relative rounded-full p-[0.6px] bg-white/30 hover:bg-white/50 transition-colors group overflow-hidden btn-glow-dark">
+                        <div class="relative bg-black rounded-full px-[29px] py-[11px] flex items-center justify-center z-10">
+                            <span class="text-white text-[14px] font-medium tracking-widest">了解更多</span>
+                        </div>
+                    </a>
+                </div>
+                <!-- Glassmorphism Image Placeholder -->
+                <a href="https://visualstudio.microsoft.com/zh-hans/downloads/" target="_blank" class="flex-1 w-full aspect-[4/3] rounded-[24px] bg-white/[0.03] border border-white/[0.08] backdrop-blur-xl shadow-[0_8px_32px_0_rgba(255,255,255,0.05)] flex items-center justify-center relative overflow-hidden group cursor-pointer hover:scale-[1.02] transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-br from-[#5C2D91]/30 to-transparent opacity-30 group-hover:opacity-50 transition-opacity duration-500"></div>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Visual_Studio_Icon_2019.svg" alt="Visual Studio" class="w-32 h-32 z-10 drop-shadow-[0_0_15px_rgba(92,45,145,0.5)] object-contain group-hover:scale-110 transition-transform duration-500">
+                </a>
+            </section>
+
+            <!-- Data Structures Section (Checkerboard Right) -->
+            <section class="flex flex-col md:flex-row-reverse items-center gap-[40px] md:gap-[80px]">
+                <div class="flex-1 w-full">
+                    <h2 class="text-[32px] md:text-[48px] font-medium text-white mb-[24px] tracking-wide">数据结构</h2>
+                    <p class="text-[16px] font-normal text-white/70 leading-[1.6] mb-[40px] tracking-wide">
+                        通过高级数据结构打下坚实基础。从基础数组到复杂的树和图，全面优化你的代码性能。
+                    </p>
+                    <a href="https://www.hello-algo.com/" target="_blank" class="inline-block relative rounded-full p-[0.6px] bg-white/30 hover:bg-white/50 transition-colors group overflow-hidden btn-glow-dark">
+                        <div class="relative bg-black rounded-full px-[29px] py-[11px] flex items-center justify-center z-10">
+                            <span class="text-white text-[14px] font-medium tracking-widest">了解更多</span>
+                        </div>
+                    </a>
+                </div>
+                <!-- Glassmorphism Image Placeholder -->
+                <a href="https://leetcode.cn/" target="_blank" class="flex-1 w-full aspect-[4/3] rounded-[24px] bg-white/[0.03] border border-white/[0.08] backdrop-blur-xl shadow-[0_8px_32px_0_rgba(255,255,255,0.05)] flex items-center justify-center relative overflow-hidden group cursor-pointer hover:scale-[1.02] transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-bl from-[#FFA116]/30 to-transparent opacity-30 group-hover:opacity-50 transition-opacity duration-500"></div>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" alt="LeetCode" class="w-32 h-32 z-10 drop-shadow-[0_0_15px_rgba(255,161,22,0.5)] object-contain group-hover:scale-110 transition-transform duration-500" style="filter: brightness(0) invert(1) sepia(1) saturate(5) hue-rotate(350deg) brightness(1.1);">
+                </a>
+            </section>
+
+            <!-- Features Section (4 Cards) -->
+            <section class="w-full flex flex-col gap-[60px]">
+                <h2 class="text-[32px] md:text-[48px] font-medium text-white text-center tracking-widest">核心算法</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-[24px]">
+                    
+                    <!-- DP Card -->
+                    <div class="p-[32px] rounded-[24px] bg-white/[0.03] border border-white/[0.08] backdrop-blur-xl shadow-[0_8px_32px_0_rgba(255,255,255,0.05)] hover:bg-white/[0.06] transition-all duration-300 group relative overflow-hidden flex flex-col items-start">
+                        <div class="absolute top-0 left-[15%] right-[15%] h-[12px] bg-[radial-gradient(ellipse_at_top,rgba(255,255,255,0.3),transparent_70%)] blur-[2px] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+                        <h3 class="text-[20px] font-medium text-white mb-[16px] z-10 tracking-wide">动态规划</h3>
+                        <p class="text-white/60 text-[14px] leading-[1.6] z-10 tracking-wide">状态转移、记忆化搜索与各类优化技术。</p>
+                    </div>
+
+                    <!-- Graph Theory Card -->
+                    <div class="p-[32px] rounded-[24px] bg-white/[0.03] border border-white/[0.08] backdrop-blur-xl shadow-[0_8px_32px_0_rgba(255,255,255,0.05)] hover:bg-white/[0.06] transition-all duration-300 group relative overflow-hidden flex flex-col items-start">
+                        <div class="absolute top-0 left-[15%] right-[15%] h-[12px] bg-[radial-gradient(ellipse_at_top,rgba(255,255,255,0.3),transparent_70%)] blur-[2px] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+                        <h3 class="text-[20px] font-medium text-white mb-[16px] z-10 tracking-wide">图论</h3>
+                        <p class="text-white/60 text-[14px] leading-[1.6] z-10 tracking-wide">最短路径、网络流、二分图与生成树算法。</p>
+                    </div>
+
+                    <!-- Number Theory Card -->
+                    <div class="p-[32px] rounded-[24px] bg-white/[0.03] border border-white/[0.08] backdrop-blur-xl shadow-[0_8px_32px_0_rgba(255,255,255,0.05)] hover:bg-white/[0.06] transition-all duration-300 group relative overflow-hidden flex flex-col items-start">
+                        <div class="absolute top-0 left-[15%] right-[15%] h-[12px] bg-[radial-gradient(ellipse_at_top,rgba(255,255,255,0.3),transparent_70%)] blur-[2px] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+                        <h3 class="text-[20px] font-medium text-white mb-[16px] z-10 tracking-wide">数论</h3>
+                        <p class="text-white/60 text-[14px] leading-[1.6] z-10 tracking-wide">模运算、素数筛法、欧拉函数与密码学基础。</p>
+                    </div>
+
+                    <!-- Data Structures Card -->
+                    <div class="p-[32px] rounded-[24px] bg-white/[0.03] border border-white/[0.08] backdrop-blur-xl shadow-[0_8px_32px_0_rgba(255,255,255,0.05)] hover:bg-white/[0.06] transition-all duration-300 group relative overflow-hidden flex flex-col items-start">
+                        <div class="absolute top-0 left-[15%] right-[15%] h-[12px] bg-[radial-gradient(ellipse_at_top,rgba(255,255,255,0.3),transparent_70%)] blur-[2px] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+                        <h3 class="text-[20px] font-medium text-white mb-[16px] z-10 tracking-wide">高级数据结构</h3>
+                        <p class="text-white/60 text-[14px] leading-[1.6] z-10 tracking-wide">线段树、树状数组、平衡树与并查集应用。</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Recent Posts Section -->
+            <% if (site.posts.length > 0) { %>
+            <section class="w-full flex flex-col gap-[60px]">
+                <div class="flex items-center justify-between">
+                    <h2 class="text-[32px] md:text-[48px] font-medium text-white text-center md:text-left tracking-widest">最新文章</h2>
+                    <a href="<%- url_for('/archives') %>" class="hidden md:inline-flex items-center gap-[8px] text-white/50 hover:text-white/80 transition-colors duration-300 text-[14px] tracking-wide">
+                        查看全部
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[24px]">
+                    <% site.posts.sort('date', -1).limit(6).each(function(post) { %>
+                    <a href="<%- url_for(post.path) %>" class="p-[32px] rounded-[24px] bg-white/[0.03] border border-white/[0.08] backdrop-blur-xl shadow-[0_8px_32px_0_rgba(255,255,255,0.05)] hover:bg-white/[0.06] transition-all duration-300 group relative overflow-hidden flex flex-col h-full">
+                        <div class="absolute inset-0 bg-gradient-to-br from-[#B588F7]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div class="flex items-center gap-[8px] mb-[16px] z-10">
+                            <% if (post.categories && post.categories.length) { %>
+                            <span class="text-[12px] text-white/40 tracking-wide uppercase">
+                                <% post.categories.each(function(cat) { %><%= cat.name %><% }); %>
+                            </span>
+                            <span class="text-white/20">·</span>
+                            <% } %>
+                            <time datetime="<%= date_xml(post.date) %>" class="text-[12px] text-white/40 tracking-wide">
+                                <%- date(post.date, 'YYYY-MM-DD') %>
+                            </time>
+                        </div>
+                        <h3 class="text-[18px] font-medium text-white mb-[12px] z-10 tracking-wide group-hover:text-gradient transition-all duration-300 line-clamp-2">
+                            <%- post.title %>
+                        </h3>
+                        <% if (post.excerpt) { %>
+                        <p class="text-[14px] text-white/50 leading-[1.6] z-10 tracking-wide line-clamp-2 mt-auto">
+                            <%- strip_html(post.excerpt).substring(0, 120) %>
+                        </p>
+                        <% } %>
+                    </a>
+                    <% }); %>
+                </div>
+                <!-- Mobile "View All" -->
+                <a href="<%- url_for('/archives') %>" class="md:hidden mx-auto inline-flex items-center gap-[8px] text-white/50 hover:text-white/80 transition-colors duration-300 text-[14px] tracking-wide">
+                    查看全部文章
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </a>
+            </section>
+            <% } %>
+
+        </div>

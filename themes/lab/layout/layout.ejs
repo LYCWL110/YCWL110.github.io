@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <% if (page.title) { %>
+    <title><%= page.title %> | <%- config.title %></title>
+    <% } else if (page.category) { %>
+    <title>分类：<%= page.category %> | <%- config.title %></title>
+    <% } else if (page.tag) { %>
+    <title>标签：<%= page.tag %> | <%- config.title %></title>
+    <% } else if (is_archive()) { %>
+    <title>归档 | <%- config.title %></title>
+    <% } else { %>
+    <title><%- config.title %></title>
+    <% } %>
+    <meta name="description" content="<% if (page.description) { %><%= page.description %><% } else { %>学习分享实验室 — C++、数据结构与算法技术博客<% } %>">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['KaiTi', '楷体', 'STKaiti', 'serif'],
+                    },
+                    colors: {
+                        'black-pure': '#000000',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for precise gradients and glows */
+        .text-gradient {
+            background: linear-gradient(135deg, #B588F7 0%, #68A2F9 50%, #4496F6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        /* Subtle glow for the dark button */
+        .btn-glow-dark::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 15%;
+            right: 15%;
+            height: 12px;
+            background: radial-gradient(ellipse at top, rgba(255, 255, 255, 0.4), transparent 70%);
+            filter: blur(2px);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        /* Subtle glow for the light button */
+        .btn-glow-light::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 15%;
+            right: 15%;
+            height: 12px;
+            background: radial-gradient(ellipse at top, rgba(255, 255, 255, 1), transparent 70%);
+            filter: blur(2px);
+            z-index: 1;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="bg-black-pure font-sans text-white overflow-x-hidden antialiased">
+    <!-- Background Video -->
+    <div class="fixed inset-0 z-0">
+        <video 
+            autoplay 
+            loop 
+            muted 
+            playsinline 
+            class="w-full h-full object-cover"
+        >
+            <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260217_030345_246c0224-10a4-422c-b324-070b7c0eceda.mp4" type="video/mp4">
+        </video>
+        <!-- 50% Black Overlay -->
+        <div class="absolute inset-0 bg-black/50"></div>
+    </div>
+
+    <!-- Content Wrapper -->
+    <div class="relative z-10 min-h-screen flex flex-col">
+        <%- partial('_partial/header') %>
+        <%- body %>
+        <%- partial('_partial/footer') %>
+    </div>
+    <!-- Code Copy Script -->
+    <script src="<%- url_for('/js/copy-code.js') %>"></script>
+</body>
+</html>

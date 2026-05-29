@@ -1,0 +1,18 @@
+# lab 主题配置
+
+# Giscus 评论系统
+# 1. 仓库启用 Discussions: Settings → General → Features → Discussions
+# 2. 安装 Giscus App: https://github.com/apps/giscus
+# 3. 访问 https://giscus.app/zh-CN 获取配置参数
+giscus:
+  enable: false
+  repo: LYCWL110/YCWL110.github.io
+  repo_id: ''          # 从 giscus.app 获取
+  category: 'Announcements'
+  category_id: ''       # 从 giscus.app 获取
+  mapping: pathname
+  strict: 0
+  reactions_enabled: 1
+  input_position: bottom
+  theme: dark_dimmed
+  lang: zh-CN

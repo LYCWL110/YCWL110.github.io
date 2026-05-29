@@ -1,0 +1,7 @@
+{
+  "name": "web-dev",
+  "version": "1.0.0",
+  "description": "Web development optimization skill for Hexo/EJS/Tailwind static sites",
+  "skills": ["web-dev"],
+  "author": "local"
+}

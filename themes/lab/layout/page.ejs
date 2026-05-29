@@ -1,0 +1,82 @@
+<!-- Generic Page -->
+<main class="flex-1 w-full max-w-[900px] mx-auto pt-[120px] md:pt-[160px] pb-[80px] px-[20px] md:px-[40px]">
+
+    <!-- Back Link -->
+    <a href="<%- url_for('/') %>" class="inline-flex items-center gap-[8px] text-white/50 hover:text-white/80 transition-colors duration-300 mb-[40px] text-[14px] tracking-wide">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+        返回首页
+    </a>
+
+    <!-- Page Title -->
+    <h1 class="text-[28px] md:text-[40px] font-medium leading-[1.3] text-gradient mb-[60px] tracking-widest">
+        <%- page.title %>
+    </h1>
+
+    <!-- Page Content -->
+    <article class="prose-custom text-white/80 leading-[1.8] text-[16px] tracking-wide">
+        <%- page.content %>
+    </article>
+
+</main>
+
+<!-- Page Content Styles (reuse prose-custom from post) -->
+<style>
+    .prose-custom h2 {
+        font-size: 24px;
+        font-weight: 500;
+        color: #fff;
+        margin-top: 48px;
+        margin-bottom: 20px;
+        letter-spacing: 0.05em;
+        padding-bottom: 12px;
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .prose-custom h3 {
+        font-size: 20px;
+        font-weight: 500;
+        color: rgba(255,255,255,0.9);
+        margin-top: 36px;
+        margin-bottom: 16px;
+        letter-spacing: 0.04em;
+    }
+    .prose-custom p {
+        margin-bottom: 16px;
+        line-height: 1.8;
+    }
+    .prose-custom a {
+        color: #68A2F9;
+        text-decoration: none;
+        transition: color 0.2s;
+    }
+    .prose-custom a:hover { color: #B588F7; }
+    .prose-custom ul, .prose-custom ol { margin-bottom: 16px; padding-left: 24px; }
+    .prose-custom li { margin-bottom: 8px; }
+    .prose-custom blockquote {
+        border-left: 3px solid rgba(180,136,247,0.4);
+        padding: 12px 20px;
+        margin: 24px 0;
+        background: rgba(255,255,255,0.03);
+        border-radius: 0 12px 12px 0;
+        color: rgba(255,255,255,0.7);
+    }
+    .prose-custom code {
+        background: rgba(255,255,255,0.08);
+        padding: 2px 8px;
+        border-radius: 6px;
+        font-size: 0.9em;
+        color: #B588F7;
+    }
+    .prose-custom pre {
+        background: rgba(255,255,255,0.04) !important;
+        border: 1px solid rgba(255,255,255,0.08);
+        border-radius: 16px;
+        padding: 24px;
+        margin: 24px 0;
+        overflow-x: auto;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+    .prose-custom pre code { background: none; padding: 0; color: rgba(255,255,255,0.85); }
+    .prose-custom img { max-width: 100%; border-radius: 12px; margin: 24px 0; }
+    .prose-custom hr { border: none; border-top: 1px solid rgba(255,255,255,0.08); margin: 32px 0; }
+</style>

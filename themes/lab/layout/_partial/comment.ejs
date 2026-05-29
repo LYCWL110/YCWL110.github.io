@@ -1,0 +1,26 @@
+<!-- Giscus Comments -->
+<% if (theme.giscus && theme.giscus.enable) { %>
+<section class="w-full max-w-[900px] mx-auto pb-[80px] px-[20px] md:px-[40px]">
+    <div class="border-t border-white/[0.08] pt-[60px]">
+        <h2 class="text-[24px] font-medium text-white mb-[40px] tracking-widest">评论</h2>
+        <div id="giscus-container" class="rounded-[20px] bg-white/[0.03] border border-white/[0.08] p-[32px]">
+            <script src="https://giscus.app/client.js"
+                data-repo="<%= theme.giscus.repo %>"
+                data-repo-id="<%= theme.giscus.repo_id %>"
+                data-category="<%= theme.giscus.category %>"
+                data-category-id="<%= theme.giscus.category_id %>"
+                data-mapping="<%= theme.giscus.mapping || 'pathname' %>"
+                data-strict="<%= theme.giscus.strict || '0' %>"
+                data-reactions-enabled="<%= theme.giscus.reactions_enabled || '1' %>"
+                data-emit-metadata="0"
+                data-input-position="<%= theme.giscus.input_position || 'bottom' %>"
+                data-theme="<%= theme.giscus.theme || 'dark_dimmed' %>"
+                data-lang="<%= theme.giscus.lang || 'zh-CN' %>"
+                data-loading="lazy"
+                crossorigin="anonymous"
+                async>
+            </script>
+        </div>
+    </div>
+</section>
+<% } %>
