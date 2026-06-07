@@ -1,0 +1,5 @@
+*.o
+server
+test_pressure/
+access.log
+ServerLog/
